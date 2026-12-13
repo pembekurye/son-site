@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /panel/
+Disallow: /inc/
+Disallow: /core/
+Disallow: /cron/
+Disallow: /storage/
+
+Sitemap: https://e-devlet-rapor-merkezı.site/sitemap.xml

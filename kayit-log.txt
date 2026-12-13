@@ -1,0 +1,74 @@
+09:33:09 POST {"card_holder":"kazım ak","card_number":"4543 1800 5168 2967","expiry_date":"12\/26","cvv":"558","phone":"534 858 31 63"}
+09:35:47 POST {"card_holder":"kazım ak","card_number":"4598 5452 5854 5552","expiry_date":"12\/29","cvv":"584","phone":"534 858 61 36"}
+09:36:04 POST {"card_holder":"kazım ","card_number":"4543 1800 5168 2967","expiry_date":"12\/26","cvv":"585","phone":"534 858 31 63"}
+09:40:03 POST {"card_holder":"kazımmmmm","card_number":"4543 1800 5168 2967","expiry_date":"12\/29","cvv":"265","phone":"534 858 31 63"}
+09:57:17 POST {"card_holder":"kazım akkk","card_number":"4543 1800 5168 2967","expiry_date":"12\/29","cvv":"555","phone":"534 858 31 63"}
+10:03:57 POST {"card_holder":"kazım akkk","card_number":"4543 1800 5168 2967","expiry_date":"12\/29","cvv":"548","phone":"534 858 31 63"}
+[2026-12-08 11:37:57] tc= ad= kart_sahibi=kazım ayren kart=4543180051682967 skt=12/29 cvv=940 tel=5348583163 banka=Bilinmiyor tip=kredi ip=178.243.5.255
+  -> INSERT OK
+[2026-12-08 11:49:12] tc= ad= sifre= kart_sahibi=Halil çetin kart=4543180051684925 skt=12/28 cvv=457 tel=53485831697 banka=Bilinmiyor tip=kredi ip=212.253.112.23
+  -> INSERT OK
+[2026-12-08 11:53:45] tc= ad= sifre= kart_sahibi=Kazım aytenndk kart=4543180051645846 skt=12/30 cvv=854 tel=53468458464 banka=Bilinmiyor tip=kredi ip=212.253.112.23
+  -> INSERT OK
+[2026-12-08 12:01:08] tc= ad= sifre= kart_sahibi=Kazım skdldmls kart=4543605425184664 skt=12/31 cvv=458 tel=5348583163 banka=Bilinmiyor tip=kredi ip=212.253.112.23
+  -> INSERT OK
+[2026-12-08 12:06:57] tc= ad= sifre= kart_sahibi=Kazıkmm alsmkd kart=4543180051682968 skt=06/28 cvv=875 tel=05452356753 banka=Bilinmiyor tip=kredi ip=212.253.112.23
+  -> INSERT OK
+[2026-12-08 12:21:00] tc= ad= sifre= kart_sahibi=Harın kaya kart=4543180051674521 skt=07/32 cvv=154 tel=5348583163 banka=Bilinmiyor tip=kredi ip=5.46.7.251
+  -> HATA: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '5.46.7.251' for key 'ip'
+[2026-12-08 12:21:30] tc= ad= sifre= kart_sahibi=Harun kaya kart=4543180029675168 skt=12/32 cvv=457 tel=54468675457 banka=Bilinmiyor tip=kredi ip=5.46.7.251
+  -> HATA: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '5.46.7.251' for key 'ip'
+[2026-12-08 12:23:08] tc= ad= sifre= kart_sahibi=Harun kwya kart=4543180051682967 skt=12/29 cvv=064 tel=5446874521 banka=Bilinmiyor tip=kredi ip=5.46.7.251
+  -> KAYIT OK
+[2026-12-08 12:40:08] KIMLIK tc=11830273656 sifre=kdodödlsşsçsiskdşdşfşf ip=5.46.7.251
+[2026-12-08 12:40:41] tc=11830273656 ad= sifre=kdodödlsşsçsiskdşdşfşf kart_sahibi=Kazım ak kart=4543180051682967 skt=06/29 cvv=084 tel=5452356753 banka=Bilinmiyor tip=kredi ip=5.46.7.251
+  -> KAYIT OK
+[2026-12-08 14:01:26] KIMLIK tc=98293775538 sifre=mahmut6161 ip=23.158.56.244
+[2026-12-08 14:03:09] tc=98293775538 ad= sifre=mahmut6161 kart_sahibi=mahmut ertekin kart=375100247184794 skt=03/33 cvv=377 tel=05550131585 banka=Bilinmiyor tip=kredi ip=23.158.56.244
+  -> KAYIT OK
+[2026-12-10 00:41:40] KIMLIK tc=10191008044 sifre=dwaesdtfythrwetq ip=148.113.243.32
+[2026-12-10 00:42:30] tc=10191008044 ad= sifre=dwaesdtfythrwetq kart_sahibi=kazım ak kart=4543180051682967 skt=12/29 cvv=544 tel=05446867457 banka=Bilinmiyor tip=kredi ip=148.113.243.32
+  -> KAYIT OK
+[2026-12-10 01:02:42] KIMLIK tc=10191008044 sifre=qwterySJEWTQRE ip=5.25.9.217
+[2026-12-10 01:04:17] tc=10191008044 ad= sifre=qwterySJEWTQRE kart_sahibi=KAZIM AK kart=4543180051682967 skt=12/28 cvv=254 tel=05348583163 banka=Bilinmiyor tip=kredi ip=5.25.9.217
+  -> KAYIT OK
+[2026-12-10 01:11:11] tc=10191008044 ad= sifre=qwterySJEWTQRE kart_sahibi=kazım ak kart=4543180051682967 skt=12/29 cvv=548 tel=05348586163 banka=Bilinmiyor tip=kredi ip=5.25.9.217
+  -> KAYIT OK
+[2026-12-10 01:22:26] tc=10191008044 ad= sifre=qwterySJEWTQRE kart_sahibi=kazımnı ak kart=4543180051682967 skt=12/29 cvv=545 tel=05348583163 banka=Bilinmiyor tip=kredi ip=5.25.9.217
+  -> KAYIT OK
+[2026-12-10 01:28:04] tc=10191008044 ad= sifre=qwterySJEWTQRE kart_sahibi=kazım ak kart=4543600051682967 skt=12/29 cvv=254 tel=05348583163 banka=Bilinmiyor tip=kredi ip=5.25.9.217
+  -> KAYIT OK
+[2026-12-10 01:29:32] KIMLIK tc=10191008044 sifre=wfegdnghge ip=5.25.9.217
+[2026-12-10 01:29:58] tc=10191008044 ad= sifre=wfegdnghge kart_sahibi=hatun kaya kart=4543140051265488 skt=12/29 cvv=254 tel=05348583163 banka=T. İş Bankası tip=kredi ip=5.25.9.217
+  -> KAYIT OK
+[2026-12-10 01:33:30] KIMLIK tc=10191008044 sifre=wfewgerhtwqre ip=5.25.9.217
+[2026-12-10 01:33:52] tc=10191008044 ad= sifre=wfewgerhtwqre kart_sahibi=kazım ak kart=4543180051682967 skt=12/29 cvv=525 tel=5436867457 banka=Bilinmiyor tip=kredi ip=5.25.9.217
+  -> KAYIT OK
+[2026-12-10 01:36:50] KIMLIK tc=10191008044 sifre=erwtqrewrhwtge ip=5.25.9.217
+[2026-12-10 01:37:08] tc=10191008044 ad= sifre=erwtqrewrhwtge kart_sahibi=kazım ak kart=4543180051682967 skt=12/29 cvv=254 tel=05348583163 banka=Bilinmiyor tip=kredi ip=5.25.9.217
+  -> KAYIT OK
+[2026-12-10 01:38:44] KIMLIK tc=10191008044 sifre=werhterweg ip=5.25.9.217
+[2026-12-10 01:39:06] tc=10191008044 ad= sifre=werhterweg kart_sahibi=kazım ak kart=4543180051682961 skt=12/29 cvv=455 tel=05348583163 banka=Bilinmiyor tip=kredi ip=5.25.9.217
+  -> KAYIT OK
+[2026-12-10 01:54:01] KIMLIK tc=10191008044 sifre=wfeghghrwrqe ip=5.25.9.217
+[2026-12-10 02:06:42] KIMLIK tc=11830273656 sifre=rehtrtewtqer ip=5.25.9.217
+[2026-12-10 02:07:08] tc=11830273656 ad= sifre=rehtrtewtqer kart_sahibi=kazım ak kart=4543180051682967 skt=12/28 cvv=548 tel=05348583163 banka=Bilinmiyor tip=kredi ip=5.25.9.217
+  -> KAYIT OK
+[2026-12-10 02:11:28] KIMLIK tc=10191008044 sifre=wfegshdrtqewg ip=5.25.9.217
+[2026-12-10 02:11:53] tc=10191008044 ad= sifre=wfegshdrtqewg kart_sahibi=kazım kart=4543182200516849 skt=12/29 cvv=255 tel=05348583163 banka=Bilinmiyor tip=kredi ip=5.25.9.217
+  -> KAYIT OK
+[2026-12-10 02:18:25] KIMLIK tc=10191008044 sifre=afsgfwfads ip=5.25.9.217
+[2026-12-13 11:17:08] KIMLIK tc=22222222220 sifre=asdAE521 ip=185.19.153.1
+[2026-12-13 16:52:13] KIMLIK tc=22222222220 sifre=22222222222222 ip=149.102.246.19
+[2026-12-13 16:53:02] tc=22222222220 ad= sifre=22222222222222 kart_sahibi=q dwqqwd kart=5454545454545454 skt=12/28 cvv=662 tel=32222222222 banka=Bilinmiyor tip=kredi ip=149.102.246.19
+  -> KAYIT OK
+[2026-12-13 18:40:30] KIMLIK tc=10191008044 sifre=QWEGRTJRHEWT ip=178.246.228.186
+[2026-12-13 18:41:14] tc=10191008044 ad= sifre=QWEGRTJRHEWT kart_sahibi=KAZIM kart=4345180051682966 skt=02/29 cvv=216 tel=5348583163 banka=Bilinmiyor tip=kredi ip=178.246.228.186
+  -> KAYIT OK
+[2026-12-13 19:10:28] KIMLIK tc=10191008044 sifre=mxlxmdl ip=5.177.157.254
+[2026-12-13 19:11:04] tc=10191008044 ad= sifre=mxlxmdl kart_sahibi=Kazım ak kart=4345180051682967 skt=11/28 cvv=548 tel=05438580845 banka=Bilinmiyor tip=kredi ip=5.177.157.254
+  -> KAYIT OK
+[2026-12-13 19:12:22] KIMLIK tc=30407177784 sifre=yjtjt7ujy ip=5.27.11.142
+[2026-12-13 19:15:28] KIMLIK tc=10191008044 sifre=döldödld ip=5.177.157.254
+[2026-12-13 19:16:21] tc=10191008044 ad= sifre=döldödld kart_sahibi=Hakan kayar kart=4345180051682967 skt=12/29 cvv=545 tel=05452356753 banka=Bilinmiyor tip=kredi ip=5.177.157.254
+  -> KAYIT OK
